@@ -1,4 +1,3 @@
-# PyTorch 入门
 
 > 在本次教程指引中, 我们翻译了官方文档中 [Deep Learning with PyTorch: A 60 Minute Blitz](https://pytorch.org/tutorials/beginner/deep_learning_60min_blitz.html) Training A Classifier 的内容, 我们想说的是: 在实验过程中, 包括但不限于[PyTorch Documentation](https://pytorch.org/docs/stable/index.html), [Stack Overflow](https://stackoverflow.com/), [GitHub](https://github.com/)等网站上有许多优秀的学习内容, **搜索, 辨识并阅读英文材料, 并思考为什么寻找答案的能力**是至关重要的, 我们期望以这篇中文(翻译)的经典文档教程, 伴随着每段代码相关的思考题, 带大家掌握这样的学习方法. 未来我们会循序渐进探索PyTorch更深的内涵.
 >
