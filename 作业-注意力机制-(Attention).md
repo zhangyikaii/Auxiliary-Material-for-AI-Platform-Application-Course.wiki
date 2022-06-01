@@ -265,10 +265,14 @@ if __name__ == '__main__':
 
 &nbsp;
 
-### 更进一步: 实现Vision Transformer(ViT) (`30分`)
+### 更进一步: 理解Vision Transformer(ViT) (`30分`)
 
-该部分还在制作中, 预计将在<font color=red>5月29号</font>之前发布, 主要参考论文: [An Image is Worth 16x16 Words: Transformers for Image Recognition at Scale](https://arxiv.org/abs/2010.11929).
+Google在2020年提出Transformer跨界计算机视觉任务的ViT, 在本部分中, 请选择一篇文章([ViT原文](https://arxiv.org/abs/2010.11929)或其相关文章)阅读, 写下你的对论文的理解和思考, 最好不要超过两页纸.
 
-考虑到大家期末很忙, 所以不会很复杂.
++ 推荐阅读:
+  + Twins: Revisiting the Design of Spatial Attention in Vision Transformers [NeurIPS 2021] ([arXiv](https://arxiv.org/abs/2104.13840))
+  + Chasing Sparsity in Vision Transformers: An End-to-End Exploration [NeurIPS 2021] ([arXiv](https://arxiv.org/abs/2106.04533))
+  + All Tokens Matter: Token Labeling for Training Better Vision Transformers [NeurIPS 2021] ([arXiv](https://arxiv.org/abs/2104.10858))
+  + Not All Images are Worth 16x16 Words: Dynamic Transformers for Efficient Image Recognition [NeurIPS 2021] ([arXiv](https://arxiv.org/abs/2105.15075))
 
 该部分截止日期为: <font color=red>2022年6月16日23:59:59</font>. 提交入口见班级群消息.
